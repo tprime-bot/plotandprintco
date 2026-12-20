@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://tprime-bot.github.io/plotandprintco/sitemap.xml
+Sitemap: https://plotandprintco.com/sitemap.xml
